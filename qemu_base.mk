@@ -23,15 +23,10 @@
 # following NDK libraries: libc, libm, libstdc++, libdl, liblog
 
 # Host modules
-PRODUCT_PACKAGES += \
-    adb \
-
 PRODUCT_HOST_PACKAGES += \
     adb \
-    adbd \
     e2fsck \
     mke2fs \
-    selinux_policy \
     toybox \
     tzdata_host \
     tzdata_host_runtime_apex \
